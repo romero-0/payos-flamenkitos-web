@@ -28,7 +28,7 @@ const socialLinks = [
 const storyCards = [
   {
     title: 'Entre colegas',
-    copy: 'Nos mueve la musica y nos gusta la fiesta, asi que llevamos nuestras canciones a cualquier sitio donde apetezca montar un buen ambiente.',
+    copy: 'Nos mueve la música y nos gusta la fiesta, así que llevamos nuestras canciones a cualquier sitio donde apetezca montar un buen ambiente.',
     icon: Users,
   },
   {
@@ -38,12 +38,12 @@ const storyCards = [
   },
   {
     title: 'Fiestas privadas',
-    copy: 'Cumples, bares, reuniones y cualquier plan donde haga falta calor, cercania y ritmo de verdad.',
+    copy: 'Cumples, bares, reuniones y cualquier plan donde haga falta calor, cercanía y ritmo de verdad.',
     icon: PartyPopper,
   },
   {
     title: 'La voluntad',
-    copy: 'Cobramos la voluntad porque lo importante es disfrutar, cantar y dejar buen ambiente detras.',
+    copy: 'Cobramos la voluntad porque lo importante es disfrutar, cantar y dejar buen ambiente detrás.',
     icon: Sparkles,
   },
 ]
@@ -56,7 +56,7 @@ const artistTags = [
   'Fito y Fitipaldis',
   'Extremoduro',
   'Gipsy Kings',
-  'Los Delinquentes',
+  'Los Delinqüentes',
   'Manzanita',
   'Manuel Carrasco',
   'Pepe y Vizio',
@@ -67,8 +67,8 @@ const artistTags = [
 
 const performances = [
   {
-    title: 'Voz y compas',
-    subtitle: 'Una tarjeta centrada en la voz, el cajon y ese punto cercano del directo.',
+    title: 'Voz y compás',
+    subtitle: 'La voz, el cajón y ese ambiente cercano que se crea cuando arranca el directo.',
     badge: 'En escena',
     href: socialLinks[1].href,
     poster: '/media/concerts/concierto-voz.png',
@@ -76,7 +76,7 @@ const performances = [
   },
   {
     title: 'Guitarra al frente',
-    subtitle: 'Aqui la guitarra tiene su propio espacio para que la seccion respire mejor.',
+    subtitle: 'La guitarra al frente, marcando el ritmo y sosteniendo toda la rumba.',
     badge: 'Guitarra',
     href: socialLinks[0].href,
     poster: '/media/concerts/concierto-guitarra.png',
@@ -84,8 +84,8 @@ const performances = [
   },
   {
     title: 'Los dos en directo',
-    subtitle: 'Una tercera imagen con el duo completo para que se vea la formacion real.',
-    badge: 'Duo',
+    subtitle: 'Los dos juntos, que es como mejor se entiende el grupo y el ambiente que llevamos.',
+    badge: 'Dúo',
     href: socialLinks[1].href,
     poster: '/media/concerts/concierto-duo.png',
     imageClass: 'object-center',
@@ -109,7 +109,7 @@ const ambientBulbs = [
 const atmospherePills = [
   'Rumba de barrio',
   'Fiestas privadas',
-  'Logrono',
+  'Logroño',
   'La Rioja',
   'Buen ambiente',
 ]
@@ -213,13 +213,13 @@ function FeaturedMoment() {
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,3,1,0.05)_0%,rgba(5,3,1,0.1)_38%,rgba(5,3,1,0.82)_100%)]" />
           <div className="absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-black/50 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-10">
-            <p className="section-kicker">Momento De Directo</p>
+            <p className="section-kicker">Momento de directo</p>
             <h3 className="mt-4 max-w-3xl text-3xl font-black text-white sm:text-5xl">
-              Musica espanola de siempre, palmas cerca y ese calor de taberna que no se fuerza.
+              Música española de siempre, palmas cerca y ese calor de taberna que no se fuerza.
             </h3>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-amber-50/78 sm:text-base">
-              Una imagen grande, calida y con humo detras para que el grupo respire escenario desde
-              el centro de la web.
+              Así se vive una noche con nosotros: cerca de la gente, con buen rollo y canciones
+              que se cantan solas.
             </p>
           </div>
         </div>
@@ -293,7 +293,7 @@ function App() {
               style={{ y: heroY, opacity: heroOpacity }}
               className="relative z-10 max-w-3xl"
             >
-              <p className="section-kicker">Rumba Flamenca · Fiestas Privadas · Logrono</p>
+              <p className="section-kicker">Rumba Flamenca · Fiestas Privadas · Logroño</p>
               <h1 className="title-flamenco film-shadow mt-6 text-[4.5rem] uppercase leading-[0.82] text-white sm:text-[6.5rem] lg:text-[8.75rem]">
                 <span className="block">Payos</span>
                 <span className="block text-[#f8bb4e]">Flamenkitos</span>
@@ -302,7 +302,7 @@ function App() {
                 Rumbas, flamenco y canciones de siempre para fiestas inolvidables.
               </p>
               <p className="mt-4 max-w-xl text-base leading-7 text-amber-50/76 sm:text-lg">
-                Dos chavales de Logrono llevando la fiesta a cualquier rincon de La Rioja.
+                Dos chavales de Logroño llevando la fiesta a cualquier rincón de La Rioja.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-4">
@@ -335,7 +335,7 @@ function App() {
                 <div className="relative overflow-hidden rounded-[1.9rem] border border-amber-200/10">
                   <img
                     src="/media/branding/payos-flamencos-dibujo.png"
-                    alt="Ilustracion de Payos Flamenkitos"
+                    alt="Ilustración de Payos Flamenkitos"
                     className="h-[30rem] w-full bg-[#070401] object-contain p-2 sm:h-[36rem] sm:p-4"
                   />
                   <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,3,1,0.18)_0%,rgba(5,3,1,0.06)_42%,rgba(5,3,1,0.76)_100%)]" />
@@ -369,9 +369,9 @@ function App() {
 
         <section className="mx-auto max-w-7xl px-6 py-24 sm:py-28 lg:px-10">
           <SectionHeading
-            eyebrow="Quienes Somos"
-            title="Cercania, rumba y ganas de que cualquier noche acabe en fiesta."
-            copy="No somos una banda de escenario frio. Somos Marcos y Pablo, dos chavales de Logrono que tiran de guitarra, voz y canciones de siempre para convertir una reunion normal en un rato que se recuerda."
+            eyebrow="Quiénes Somos"
+            title="Cercanía, rumba y ganas de que cualquier noche acabe en fiesta."
+            copy="No somos una banda de escenario frío. Somos Marcos y Pablo, dos chavales de Logroño que tiran de guitarra, voz y canciones de siempre para convertir una reunión normal en un rato que se recuerda."
           />
 
           <div className="mt-12 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
@@ -384,16 +384,16 @@ function App() {
             >
               <div className="space-y-5 text-base leading-8 text-amber-50/80 sm:text-lg">
                 <p>
-                  Somos Marcos y Pablo, dos chavales de Logrono que empezaron cantando entre
+                  Somos Marcos y Pablo, dos chavales de Logroño que empezaron cantando entre
                   amigos, con una guitarra y ganas de pasar un buen rato.
                 </p>
                 <p>
-                  Nos mueve la musica espanola de siempre: rumbas, flamenco, canciones que conoce
+                  Nos mueve la música española de siempre: rumbas, flamenco, canciones que conoce
                   todo el mundo y ese ambiente que convierte cualquier noche en una fiesta
                   improvisada.
                 </p>
                 <p>
-                  Tocamos en cumpleanos, fiestas privadas, bares y reuniones por toda La Rioja.
+                  Tocamos en cumpleaños, fiestas privadas, bares y reuniones por toda La Rioja.
                 </p>
               </div>
 
@@ -440,7 +440,7 @@ function App() {
             <SectionHeading
               eyebrow="Artistas Que Tocamos"
               title="Un repertorio de barra, palmas y canciones que todo el mundo termina cantando."
-              copy="Del flamenco callejero a la rumba mas popular. Lo importante no es solo la lista, es como suena cuando la tocamos cerca de la gente."
+              copy="Del flamenco callejero a la rumba más popular. Lo importante no es solo la lista, es cómo suena cuando la tocamos cerca de la gente."
             />
 
             <div className="mt-10 flex flex-wrap gap-3">
@@ -472,8 +472,8 @@ function App() {
         <section className="px-6 py-20 lg:px-10">
           <SectionHeading
             eyebrow="Foto Del Grupo"
-            title="Una imagen central grande, calida y con presencia de directo."
-            copy="Aqui la web se para un segundo para ensenar al grupo con ese brillo de bombilla vieja, humo suave y sensacion de noche viva."
+            title="Así suena una noche con nosotros."
+            copy="Rumba, palmas y ese ambiente cálido que hace que la gente se venga arriba desde la primera canción."
             align="center"
           />
           <FeaturedMoment />
@@ -481,9 +481,9 @@ function App() {
 
         <section className="mx-auto max-w-7xl px-6 py-20 lg:px-10">
           <SectionHeading
-            eyebrow="Videos"
-            title="Imagenes reales del concierto, sin repetir logos por toda la seccion."
-            copy="He cambiado las tarjetas para que una se centre en ti, otra en la guitarra y otra en los dos juntos, usando fotogramas reales del concierto y manteniendo la web ligera."
+            eyebrow="Vídeos"
+            title="Tres momentos reales del concierto."
+            copy="Aquí puedes ver un vistazo del directo: uno a la voz y el compás, otro a la guitarra y otro a los dos juntos en escena."
           />
 
           <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
@@ -507,11 +507,11 @@ function App() {
             <div className="relative max-w-4xl">
               <p className="section-kicker">Contacto</p>
               <h2 className="mt-4 text-4xl font-black text-white sm:text-6xl">
-                Quieres este ambiente en tu fiesta?
+                ¿Quieres este ambiente en tu fiesta?
               </h2>
               <p className="mt-5 max-w-2xl text-base leading-8 text-amber-50/78 sm:text-lg">
-                Si quieres rumba, cercania y canciones que levanten la mesa, escribenos. Estamos
-                en Logrono y nos movemos por toda La Rioja.
+                Si quieres rumba, cercanía y canciones que levanten la mesa, escríbenos. Estamos
+                en Logroño y nos movemos por toda La Rioja.
               </p>
             </div>
 
@@ -548,11 +548,11 @@ function App() {
 
               <div className="rounded-[1.6rem] border border-amber-200/12 bg-black/24 p-5 backdrop-blur-md">
                 <p className="text-xs font-bold uppercase tracking-[0.24em] text-amber-100/56">
-                  Ubicacion
+                  Ubicación
                 </p>
                 <div className="mt-3 flex items-center gap-2 text-lg font-semibold text-white">
                   <MapPin className="h-5 w-5 text-amber-200" />
-                  <span>Logrono / La Rioja</span>
+                  <span>Logroño / La Rioja</span>
                 </div>
               </div>
             </div>
